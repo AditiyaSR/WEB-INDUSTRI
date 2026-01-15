@@ -1,0 +1,38 @@
+$ prisma generate && next build
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+
+✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 189ms
+
+Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+
+Tip: Need your database queries to be 1000x faster? Accelerate offers you that and more: https://pris.ly/tip-2-accelerate
+
+   ▲ Next.js 15.3.5
+   - Environments: .env
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.0s
+   Linting and checking validity of types ...
+
+./src/hooks/use-toast.ts
+21:1  Warning: Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-unused-vars').
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+Failed to compile.
+
+./skills/frontend-design/examples/typescript/sample-components.tsx:107:11
+Type error: Interface 'InputProps' incorrectly extends interface 'InputHTMLAttributes<HTMLInputElement>'.
+  Types of property 'size' are incompatible.
+    Type '"lg" | "md" | "sm" | undefined' is not assignable to type 'number | undefined'.
+      Type 'string' is not assignable to type 'number'.
+
+[0m [90m 105 |[39m [90m// ============================================[39m[0m
+[0m [90m 106 |[39m[0m
+[0m[31m[1m>[22m[39m[90m 107 |[39m [36minterface[39m [33mInputProps[39m [36mextends[39m [33mInputHTMLAttributes[39m[33m<[39m[33mHTMLInputElement[39m[33m>[39m {[0m
+[0m [90m     |[39m           [31m[1m^[22m[39m[0m
+[0m [90m 108 |[39m   label[33m?[39m[33m:[39m string[33m;[39m[0m
+[0m [90m 109 |[39m   error[33m?[39m[33m:[39m string[33m;[39m[0m
+[0m [90m 110 |[39m   helperText[33m?[39m[33m:[39m string[33m;[39m[0m
+Next.js build worker exited with code: 1 and signal: null
+error: script "build" exited with code 1

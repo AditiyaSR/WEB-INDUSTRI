@@ -1,0 +1,5 @@
+# Ignore unnecessary folders for Vercel deployment
+skills/**
+examples/**
+upload/**
+*.log
